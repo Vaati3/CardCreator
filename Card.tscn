@@ -1,0 +1,312 @@
+[gd_scene load_steps=22 format=3 uid="uid://8egunkbps1u3"]
+
+[ext_resource type="Script" uid="uid://1afogs7y3dq3" path="res://Card.cs" id="1_hael8"]
+[ext_resource type="FontFile" uid="uid://c7uofcuogcpuw" path="res://Resources/Merienda-VariableFont_wght.ttf" id="2_21rx5"]
+[ext_resource type="Texture2D" uid="uid://djf4fbqsp2h10" path="res://Images/default.png" id="2_hael8"]
+[ext_resource type="Texture2D" uid="uid://d4i4f6yhiur1s" path="res://Resources/SacrificeIcon.png" id="3_wi8ie"]
+[ext_resource type="Texture2D" uid="uid://bbhgvoey8vnbd" path="res://Resources/icons.png" id="4_3ujke"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i2pxo"]
+bg_color = Color(0.466667, 0.866667, 0.466667, 1)
+border_width_left = 7
+border_width_top = 7
+border_width_right = 7
+border_width_bottom = 7
+border_color = Color(0, 0.403922, 0.309804, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+
+[sub_resource type="Theme" id="Theme_hael8"]
+Panel/styles/panel = SubResource("StyleBoxFlat_i2pxo")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21rx5"]
+bg_color = Color(0, 0, 0, 0.490196)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hael8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_21rx5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3ujke"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wi8ie"]
+bg_color = Color(0, 0.403922, 0.309804, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wi8ie"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8ekg7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w7jam"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iiotd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vis3t"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ouqws"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dd2wi"]
+bg_color = Color(0.625575, 1.43189e-06, 5.77569e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3ujke"]
+bg_color = Color(0, 0.0714449, 0.495793, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wi8ie"]
+atlas = ExtResource("4_3ujke")
+region = Rect2(0, 0, 20, 20)
+
+[node name="Card" type="Panel"]
+custom_minimum_size = Vector2(200, 300)
+pivot_offset = Vector2(100, 150)
+theme = SubResource("Theme_hael8")
+script = ExtResource("1_hael8")
+mainColours = PackedColorArray(0, 0.403922, 0.309804, 1, 0.166828, 0.0793771, 6.01634e-09, 1, 0.792981, 0.699396, 0.467793, 1, 0.729412, 0.509804, 0.0745098, 1)
+secondaryColours = PackedColorArray(0.466667, 0.866667, 0.466667, 1, 0.576182, 0.345195, 0.135266, 1, 0.936811, 0.887907, 0.768432, 1, 0.94902, 0.67451, 0.156863, 1)
+
+[node name="Infos" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="NamePanel" type="Panel" parent="Infos"]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 10.0
+offset_right = 187.0
+offset_bottom = 37.0
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_21rx5")
+
+[node name="Label" type="LineEdit" parent="Infos/NamePanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -3.0
+offset_right = -28.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_21rx5")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hael8")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_21rx5")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_3ujke")
+placeholder_text = "Card Name"
+max_length = 30
+
+[node name="CostOld" type="HBoxContainer" parent="Infos/NamePanel"]
+visible = false
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -55.0
+offset_top = -9.5
+offset_right = -4.0
+offset_bottom = 9.5
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+alignment = 2
+
+[node name="Control" type="Control" parent="Infos/NamePanel"]
+custom_minimum_size = Vector2(17, 17)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -10.0
+offset_right = -3.0
+offset_bottom = 9.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="SacrificeIcon" type="TextureRect" parent="Infos/NamePanel/Control"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -0.7
+offset_right = 1.0
+offset_bottom = 1.3
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_wi8ie")
+expand_mode = 2
+
+[node name="Panel" type="Panel" parent="Infos/NamePanel/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wi8ie")
+
+[node name="Label" type="Label" parent="Infos/NamePanel/Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.84
+offset_bottom = 3.16
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_21rx5")
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Image" type="TextureRect" parent="Infos"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -92.0
+offset_top = -108.0
+offset_right = 92.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_hael8")
+stretch_mode = 5
+
+[node name="DescPanel" type="Panel" parent="Infos"]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 178.0
+offset_right = 187.0
+offset_bottom = 262.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_21rx5")
+
+[node name="Type" type="LineEdit" parent="Infos/DescPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 3.0
+offset_right = -3.0
+offset_bottom = 31.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_21rx5")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wi8ie")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_8ekg7")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_w7jam")
+placeholder_text = "Type"
+max_length = 18
+
+[node name="Desc" type="TextEdit" parent="Infos/DescPanel"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -63.0
+offset_right = -3.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_21rx5")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxEmpty_iiotd")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vis3t")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_ouqws")
+placeholder_text = "Description"
+wrap_mode = 1
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="AtkLabel" type="Label" parent="Infos"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 13.0
+offset_top = -36.0
+offset_right = 38.0
+offset_bottom = -11.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_21rx5")
+theme_override_styles/normal = SubResource("StyleBoxFlat_dd2wi")
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DefLabel" type="Label" parent="Infos"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 161.0
+offset_top = -35.0
+offset_right = 186.0
+offset_bottom = -10.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_21rx5")
+theme_override_styles/normal = SubResource("StyleBoxFlat_3ujke")
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Verso" type="TextureRect" parent="."]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_wi8ie")
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="gui_input" from="Infos/NamePanel" to="." method="_on_gui_input"]
+[connection signal="editing_toggled" from="Infos/NamePanel/Label" to="." method="EditingToggled"]
+[connection signal="text_changed" from="Infos/NamePanel/Label" to="." method="NameChanged"]
+[connection signal="editing_toggled" from="Infos/DescPanel/Type" to="." method="EditingToggled"]
+[connection signal="text_changed" from="Infos/DescPanel/Type" to="." method="TypeChanged"]
+[connection signal="gui_input" from="Infos/DescPanel/Desc" to="." method="_on_gui_input"]
+[connection signal="text_changed" from="Infos/DescPanel/Desc" to="." method="DescChanged"]

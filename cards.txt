@@ -1,0 +1,42 @@
+{"environment":0,"category":0,"costType":0,"cost":3,"name":"Bucheron","type":"Humain","desc":"Genere un env\nTuto un Timber !!","atk":3,"def":4}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Castor","type":"Rongeur","desc":"\u002B 1 de def pour chaque environment foret ","atk":2,"def":2}
+{"environment":0,"category":0,"costType":0,"cost":2,"name":"Cerf","type":"Equid\u00E9/Cervid\u00E9","desc":"Switch une creature de votre choix","atk":2,"def":3}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Ecureuil","type":"Rongeur","desc":"Genere un env","atk":1,"def":1}
+{"environment":0,"category":0,"costType":0,"cost":0,"name":"Forest Spirit","type":"Imaginaire","desc":"Sacrifice\nGenere 2 env","atk":1,"def":3}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Hibou","type":"Oiseau","desc":"Tuto un rongeur","atk":2,"def":1}
+{"environment":0,"category":0,"costType":0,"cost":0,"name":"La B\u00EAte","type":"Imaginaire","desc":"Sacrifice: 2\nWIP","atk":5,"def":3}
+{"environment":0,"category":0,"costType":0,"cost":2,"name":"Loup","type":"Canid\u00E9","desc":"\u002B 1 d\u0027atk pour chaque autre canid\u00E9 sur le terrain","atk":3,"def":3}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Moineau","type":"Oiseau","desc":"Renvoi un env dans la main","atk":1,"def":1}
+{"environment":0,"category":0,"costType":0,"cost":4,"name":"Ours Brun","type":"Ursid\u00E9","desc":"Dommage per\u00E7ant","atk":6,"def":6}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Ourson","type":"Ursid\u00E9","desc":"Si detruite au combat, le joueur peut jouer un Ursid\u00E9 a moiti\u00E9 prix","atk":0,"def":1}
+{"environment":0,"category":0,"costType":0,"cost":2,"name":"Pie","type":"Oiseau","desc":"Voler un env aleatoirement","atk":1,"def":3}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Raton-Laveur","type":"Canid\u00E9","desc":"\u002B 1 d\u0027atk pour chaque canid\u00E9 dans votre defausse","atk":1,"def":3}
+{"environment":0,"category":0,"costType":0,"cost":1,"name":"Renard","type":"Canid\u00E9","desc":"Dommage direct","atk":1,"def":2}
+{"environment":0,"category":0,"costType":0,"cost":2,"name":"Sanglier","type":"Suid\u00E9","desc":"Renvoi une cr\u00E9ature dans la main","atk":3,"def":2}
+{"environment":0,"category":1,"costType":0,"cost":0,"name":"Bosquet","type":"Pi\u00E9ge","desc":"Prot\u00E9ge une cr\u00E9ature d\u0027attaque et des effets de cartes pendant un tour","atk":0,"def":0}
+{"environment":0,"category":1,"costType":0,"cost":1,"name":"Feu de For\u00EAt","type":"Pi\u00E9ge","desc":"Detruit tous env sur mon terrain et pioche autant de cartes que le nombre detruit","atk":0,"def":0}
+{"environment":0,"category":1,"costType":0,"cost":0,"name":"Timber !!","type":"Pi\u00E9ge","desc":"Detruit une cr\u00E9ature au choix","atk":0,"def":0}
+{"environment":0,"category":2,"costType":0,"cost":0,"name":"Barrage","type":"Pi\u00E9ge continu","desc":"Inverse la def et l\u0027atk de tous les castors sur le terrain","atk":0,"def":0}
+{"environment":0,"category":2,"costType":0,"cost":0,"name":"Hurlement","type":"Pi\u00E9ge continu","desc":"A chaque fois que vous jouer un Canid\u00E9: tuto un canid\u00E9","atk":0,"def":0}
+{"environment":1,"category":0,"costType":0,"cost":2,"name":"Aigle","type":"Oiseau","desc":"Instant: Detruit un env au choix","atk":4,"def":1}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Bouquetin","type":"Bovid\u00E9","desc":"\u002B 1 d\u0027atk par tour ne position d\u0027attaque","atk":0,"def":3}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Chamois","type":"Bovid\u00E9","desc":"Switch apr\u00E9s avoir attaqu\u00E9","atk":2,"def":1}
+{"environment":1,"category":0,"costType":0,"cost":3,"name":"Dahu","type":"Imagninaire","desc":"Inverse atk/def a chaque tour","atk":4,"def":2}
+{"environment":1,"category":0,"costType":0,"cost":2,"name":"Grand Duc","type":"Oiseau","desc":"Tuto rongeur","atk":4,"def":2}
+{"environment":1,"category":0,"costType":0,"cost":4,"name":"Grizzli","type":"Ursid\u00E9","desc":"Dommage per\u00E7ant","atk":7,"def":7}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Hermine","type":"Rongeur","desc":"Ne peut etre attaquer que si seule","atk":3,"def":1}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Lama","type":"Cam\u00E9lid\u00E9","desc":"-2 d\u0027atk sur la cr\u00E9ature  de votre choix","atk":2,"def":2}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Li\u00E9vre","type":"Rongeur","desc":"Tuto un Li\u00E9vre","atk":1,"def":1}
+{"environment":1,"category":0,"costType":0,"cost":3,"name":"Lynx","type":"F\u00E9lin","desc":"Detruit une cr\u00E9ature au hazard","atk":5,"def":3}
+{"environment":1,"category":0,"costType":0,"cost":2,"name":"Manul","type":"F\u00E9lin","desc":"Detruit le monstre qu\u0027il combat si la def de son adversaire est inferieure a son atk","atk":3,"def":3}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Marmotte","type":"Rongeur","desc":"Survie 1 attaque par tour","atk":1,"def":3}
+{"environment":1,"category":0,"costType":0,"cost":2,"name":"Mouflon","type":"Ovin","desc":"Provocation","atk":1,"def":4}
+{"environment":1,"category":0,"costType":0,"cost":1,"name":"Pic Vert","type":"Oiseau","desc":"Detruit un env,\n2 env si For\u00EAt WIP","atk":1,"def":2}
+{"environment":1,"category":0,"costType":0,"cost":2,"name":"Vautour","type":"Oiseau","desc":"\u002B 1 d\u0027atk quand une cr\u00E9ature alli\u00E9 est detruite","atk":1,"def":3}
+{"environment":1,"category":1,"costType":0,"cost":0,"name":"Grotte","type":"Pi\u00E9ge","desc":"Empeche l\u0027attaque des cr\u00E9atures","atk":0,"def":0}
+{"environment":1,"category":1,"costType":0,"cost":1,"name":"Tremblement de terre","type":"Pi\u00E9ge","desc":"Toutes les cr\u00E9ature retourne a la main","atk":0,"def":0}
+{"environment":1,"category":1,"costType":0,"cost":2,"name":"Volcan","type":"Pi\u00E9ge","desc":"Detruit toutes les cartes sur le plateau","atk":0,"def":0}
+{"environment":1,"category":2,"costType":0,"cost":0,"name":"Eboulement","type":"Pi\u00E9ge continu","desc":"- 1 env pour chaque joueur","atk":0,"def":0}
+{"environment":1,"category":2,"costType":0,"cost":0,"name":"Snow Storm","type":"Pi\u00E9ge continu","desc":"Les cr\u00E9ature ne peuvent pas attaquer le tour ou elles sont poser","atk":0,"def":0}
+{"environment":2,"category":0,"costType":0,"cost":2,"name":"Poule","type":"Oiseau","desc":"Au debut de chaque tour, 50% Pioche une carte en plus WIP\nregne pv?","atk":0,"def":2}
+{"environment":3,"category":1,"costType":0,"cost":0,"name":"Mirage","type":"Pi\u00E9ge","desc":"Si une cr\u00E9ature attaque; passer le tour","atk":0,"def":0}

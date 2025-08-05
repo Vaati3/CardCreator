@@ -1,0 +1,273 @@
+[gd_scene load_steps=5 format=3 uid="uid://dq08ycri7umyo"]
+
+[ext_resource type="Script" uid="uid://dkjw1wnjlbcet" path="res://CardCollection.cs" id="1_74bgg"]
+[ext_resource type="FontFile" uid="uid://c7uofcuogcpuw" path="res://Resources/Merienda-VariableFont_wght.ttf" id="2_q0cj8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_74bgg"]
+bg_color = Color(0.625575, 1.43189e-06, 5.77569e-07, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q0cj8"]
+bg_color = Color(0, 0.0714449, 0.495793, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="CardCollection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_74bgg")
+metadata/_edit_lock_ = true
+
+[node name="ExportContainer" type="SubViewportContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 610)
+
+[node name="SubViewport" type="SubViewport" parent="ExportContainer"]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(820, 1220)
+render_target_update_mode = 4
+
+[node name="GridContainer" type="GridContainer" parent="ExportContainer/SubViewport"]
+offset_right = 40.0
+offset_bottom = 40.0
+pivot_offset = Vector2(407.5, 607.5)
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 5
+columns = 4
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.505882, 0.505882, 0.662745, 1)
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+custom_minimum_size = Vector2(1100, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -610.0
+offset_top = -346.0
+offset_right = 514.0
+offset_bottom = 354.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+scroll_deadzone = 6
+
+[node name="Cards" type="GridContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 16
+columns = 5
+
+[node name="SidePanel" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -125.0
+grow_horizontal = 0
+grow_vertical = 2
+color = Color(0.11987, 0.17606, 0.299049, 1)
+
+[node name="VBox" type="VBoxContainer" parent="SidePanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Card" type="Button" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "New
+Card"
+
+[node name="Env" type="OptionButton" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+disabled = true
+text_overrun_behavior = 3
+
+[node name="CostType" type="OptionButton" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+disabled = true
+text_overrun_behavior = 3
+
+[node name="Cost" type="HBoxContainer" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(74, 31)
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="-" type="Button" parent="SidePanel/VBox/Cost"]
+custom_minimum_size = Vector2(20, 30)
+layout_mode = 2
+disabled = true
+text = "-"
+
+[node name="CostLabel" type="Label" parent="SidePanel/VBox/Cost"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="+" type="Button" parent="SidePanel/VBox/Cost"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+disabled = true
+text = "+"
+
+[node name="Atk" type="HBoxContainer" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(74, 31)
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="-" type="Button" parent="SidePanel/VBox/Atk"]
+custom_minimum_size = Vector2(20, 30)
+layout_mode = 2
+disabled = true
+text = "-"
+
+[node name="AtkLabel" type="Label" parent="SidePanel/VBox/Atk"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_q0cj8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_74bgg")
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="+" type="Button" parent="SidePanel/VBox/Atk"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+disabled = true
+text = "+"
+
+[node name="Def" type="HBoxContainer" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(74, 31)
+layout_mode = 2
+size_flags_horizontal = 4
+alignment = 1
+
+[node name="-" type="Button" parent="SidePanel/VBox/Def"]
+custom_minimum_size = Vector2(20, 30)
+layout_mode = 2
+disabled = true
+text = "-"
+
+[node name="DefLabel" type="Label" parent="SidePanel/VBox/Def"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("2_q0cj8")
+theme_override_styles/normal = SubResource("StyleBoxFlat_q0cj8")
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="+" type="Button" parent="SidePanel/VBox/Def"]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+disabled = true
+text = "+"
+
+[node name="Category" type="OptionButton" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+disabled = true
+text_overrun_behavior = 3
+fit_to_longest_item = false
+
+[node name="SortEnv" type="Button" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "Sort
+Env"
+
+[node name="SortAlpha" type="Button" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "Sort
+Alpha"
+
+[node name="Delete" type="Button" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "Delete
+Card"
+
+[node name="Save" type="Button" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(64, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "Save"
+
+[node name="Export" type="Button" parent="SidePanel/VBox"]
+custom_minimum_size = Vector2(64, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_q0cj8")
+text = "Export"
+
+[connection signal="pressed" from="SidePanel/VBox/Card" to="." method="AddCard"]
+[connection signal="item_selected" from="SidePanel/VBox/Env" to="." method="SelectEnv"]
+[connection signal="item_selected" from="SidePanel/VBox/CostType" to="." method="SelectCostType"]
+[connection signal="pressed" from="SidePanel/VBox/Cost/-" to="." method="SubCost"]
+[connection signal="pressed" from="SidePanel/VBox/Cost/+" to="." method="AddCost"]
+[connection signal="pressed" from="SidePanel/VBox/Atk/-" to="." method="SubAtk"]
+[connection signal="pressed" from="SidePanel/VBox/Atk/+" to="." method="AddAtk"]
+[connection signal="pressed" from="SidePanel/VBox/Def/-" to="." method="SubDef"]
+[connection signal="pressed" from="SidePanel/VBox/Def/+" to="." method="AddDef"]
+[connection signal="item_selected" from="SidePanel/VBox/Category" to="." method="SelectCategory"]
+[connection signal="pressed" from="SidePanel/VBox/SortEnv" to="." method="SortEnv"]
+[connection signal="pressed" from="SidePanel/VBox/SortAlpha" to="." method="SortAlpha"]
+[connection signal="pressed" from="SidePanel/VBox/Delete" to="." method="DeleteCard"]
+[connection signal="pressed" from="SidePanel/VBox/Save" to="." method="Save"]
+[connection signal="pressed" from="SidePanel/VBox/Export" to="." method="ExportCards"]
